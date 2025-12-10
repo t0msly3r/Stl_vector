@@ -137,17 +137,4 @@ Compile with any C++17+ compiler:
 
 g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o vector_test
 
-🎯 Purpose of This Project
 
-This is not intended as a replacement for the standard library.
-Instead, it is a learning and demonstration project built to understand:
-
-What std::vector does internally
-
-How memory and objects behave at a low level
-
-How modern C++ handles ownership and movement
-
-How to build safe abstractions over raw memory
-
-It’s a perfect addition to a C++ portfolio or interview preparation.
